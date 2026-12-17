@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · press</title>
+  </head>
+  <body>
+    <outline text="Newsrooms and audience" title="Newsrooms and audience">
+      <outline text="JournalismAI" title="JournalismAI" type="rss" xmlUrl="https://www.journalismai.info/blog?format=rss" htmlUrl="https://www.journalismai.info/blog/" />
+      <outline text="Generative AI in the Newsroom" title="Generative AI in the Newsroom" type="rss" xmlUrl="https://generative-ai-newsroom.com/feed" htmlUrl="https://generative-ai-newsroom.com/" />
+      <outline text="Reuters Institute" title="Reuters Institute" type="rss" xmlUrl="https://reutersinstitute.politics.ox.ac.uk/rss.xml" htmlUrl="https://reutersinstitute.politics.ox.ac.uk/" />
+      <outline text="The Journalist’s Resource" title="The Journalist’s Resource" type="rss" xmlUrl="https://journalistsresource.org/feed/" htmlUrl="https://journalistsresource.org/" />
+      <outline text="Full Fact" title="Full Fact" type="rss" xmlUrl="https://fullfact.org/feed/" htmlUrl="https://fullfact.org/" />
+      <outline text="Digiday" title="Digiday" type="rss" xmlUrl="https://digiday.com/feed/" htmlUrl="https://digiday.com/" />
+      <outline text="Press Gazette" title="Press Gazette" type="rss" xmlUrl="https://pressgazette.co.uk/feed/" htmlUrl="https://pressgazette.co.uk/" />
+      <outline text="Columbia Journalism Review" title="Columbia Journalism Review" type="rss" xmlUrl="https://www.cjr.org/feed" htmlUrl="https://www.cjr.org" />
+      <outline text="Podnews" title="Podnews" type="rss" xmlUrl="https://podnews.net/rss" htmlUrl="https://podnews.net" />
+      <outline text="Search Engine Journal · Generative AI" title="Search Engine Journal · Generative AI" type="rss" xmlUrl="https://www.searchenginejournal.com/category/generative-ai/feed/" htmlUrl="https://www.searchenginejournal.com/category/digital/generative-ai/" />
+      <outline text="Ahrefs" title="Ahrefs" type="rss" xmlUrl="https://ahrefs.com/blog/feed/" htmlUrl="https://ahrefs.com/blog/" />
+      <outline text="SparkToro" title="SparkToro" type="rss" xmlUrl="https://sparktoro.com/blog/feed/" htmlUrl="https://sparktoro.com/blog/" />
+      <outline text="Writesonic" title="Writesonic" type="rss" xmlUrl="https://writesonic.com/blog/rss.xml" htmlUrl="https://writesonic.com/blog" />
+    </outline>
+  </body>
+</opml>

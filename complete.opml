@@ -1,0 +1,210 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · complete</title>
+  </head>
+  <body>
+    <outline text="Model and product news" title="Model and product news">
+      <outline text="OpenAI News" title="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news" />
+      <outline text="Claude Changelog" title="Claude Changelog" type="rss" xmlUrl="https://claude.com/changelog/rss.xml" htmlUrl="https://claude.com/changelog" />
+      <outline text="Claude Articles" title="Claude Articles" type="rss" xmlUrl="https://claude.com/resources/articles/rss.xml" htmlUrl="https://claude.com/resources/articles" />
+      <outline text="Mistral" title="Mistral" type="rss" xmlUrl="https://mistral.ai/news/rss" htmlUrl="https://mistral.ai/news/" />
+      <outline text="Qwen Research" title="Qwen Research" type="rss" xmlUrl="https://qwen.ai/research/rss" htmlUrl="https://qwen.ai/research" />
+      <outline text="Z.ai API · GLM" title="Z.ai API · GLM" type="rss" xmlUrl="https://docs.z.ai/release-notes/new-released/rss.xml" htmlUrl="https://docs.z.ai/release-notes/new-released" />
+      <outline text="Google AI" title="Google AI" type="rss" xmlUrl="https://blog.google/innovation-and-ai/technology/ai/rss/" htmlUrl="https://blog.google/innovation-and-ai/technology/ai/" />
+      <outline text="Google Gemini" title="Google Gemini" type="rss" xmlUrl="https://blog.google/products-and-platforms/products/gemini/rss/" htmlUrl="https://blog.google/products-and-platforms/products/gemini/" />
+      <outline text="Gemini Notebook" title="Gemini Notebook" type="rss" xmlUrl="https://blog.google/innovation-and-ai/products/gemini-notebook/rss/" htmlUrl="https://blog.google/innovation-and-ai/products/gemini-notebook/" />
+      <outline text="Google Labs" title="Google Labs" type="rss" xmlUrl="https://blog.google/innovation-and-ai/models-and-research/google-labs/rss/" htmlUrl="https://blog.google/innovation-and-ai/models-and-research/google-labs/" />
+      <outline text="Google Search" title="Google Search" type="rss" xmlUrl="https://blog.google/products-and-platforms/products/search/rss/" htmlUrl="https://blog.google/products-and-platforms/products/search/" />
+      <outline text="Google Chrome" title="Google Chrome" type="rss" xmlUrl="https://blog.google/products-and-platforms/products/chrome/rss/" htmlUrl="https://blog.google/products-and-platforms/products/chrome/" />
+      <outline text="Google Workspace" title="Google Workspace" type="rss" xmlUrl="https://feeds.feedburner.com/GoogleAppsUpdates" htmlUrl="https://workspaceupdates.googleblog.com/" />
+      <outline text="Microsoft AI" title="Microsoft AI" type="rss" xmlUrl="https://news.microsoft.com/source/topics/ai/feed/" htmlUrl="https://news.microsoft.com/source/topics/ai/" />
+      <outline text="Microsoft Copilot" title="Microsoft Copilot" type="rss" xmlUrl="https://www.microsoft.com/en-us/copilot/blog/feed/" htmlUrl="https://www.microsoft.com/en-us/copilot/blog/" />
+      <outline text="Perplexity API" title="Perplexity API" type="rss" xmlUrl="https://docs.perplexity.ai/docs/resources/changelog/rss.xml" htmlUrl="https://docs.perplexity.ai/docs/resources/changelog" />
+    </outline>
+    <outline text="Research labs" title="Research labs">
+      <outline text="Google DeepMind" title="Google DeepMind" type="rss" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/blog/" />
+      <outline text="Google Research" title="Google Research" type="rss" xmlUrl="https://research.google/blog/rss/" htmlUrl="https://research.google/blog/" />
+      <outline text="Apple Machine Learning Research" title="Apple Machine Learning Research" type="rss" xmlUrl="https://machinelearning.apple.com/rss.xml" htmlUrl="https://machinelearning.apple.com" />
+      <outline text="Microsoft Research" title="Microsoft Research" type="rss" xmlUrl="https://www.microsoft.com/en-us/research/feed/" htmlUrl="https://www.microsoft.com/en-us/research/" />
+      <outline text="Microsoft AI for Good Lab" title="Microsoft AI for Good Lab" type="rss" xmlUrl="https://www.microsoft.com/en-us/research/group/ai-frontiers/feed/" htmlUrl="https://www.microsoft.com/en-us/research/" />
+      <outline text="Meta Engineering · ML Applications" title="Meta Engineering · ML Applications" type="rss" xmlUrl="https://engineering.fb.com/category/ml-applications/feed/" htmlUrl="https://engineering.fb.com/category/ml-applications/" />
+      <outline text="Allen Institute for AI" title="Allen Institute for AI" type="rss" xmlUrl="https://allenai.org/rss.xml" htmlUrl="https://allenai.org/blog" />
+      <outline text="Berkeley AI Research" title="Berkeley AI Research" type="rss" xmlUrl="https://bair.berkeley.edu/blog/feed.xml" htmlUrl="https://bair.berkeley.edu/blog/" />
+      <outline text="MIT News · AI" title="MIT News · AI" type="rss" xmlUrl="https://news.mit.edu/rss/topic/artificial-intelligence2" htmlUrl="https://news.mit.edu/topic/artificial-intelligence2" />
+      <outline text="NeurIPS" title="NeurIPS" type="rss" xmlUrl="https://blog.neurips.cc/feed/" htmlUrl="https://blog.neurips.cc" />
+    </outline>
+    <outline text="Creative tools" title="Creative tools">
+      <outline text="ElevenLabs" title="ElevenLabs" type="rss" xmlUrl="https://elevenlabs.io/blog/rss.xml" htmlUrl="https://elevenlabs.io/blog" />
+      <outline text="Suno" title="Suno" type="rss" xmlUrl="https://suno.com/blog/rss.xml" htmlUrl="https://suno.com/blog" />
+      <outline text="Stability AI" title="Stability AI" type="rss" xmlUrl="https://stability.ai/news-updates?format=rss" htmlUrl="https://stability.ai/news-updates/" />
+      <outline text="Kapwing" title="Kapwing" type="rss" xmlUrl="https://www.kapwing.com/resources/rss/" htmlUrl="https://www.kapwing.com/resources/" />
+      <outline text="Riverside" title="Riverside" type="rss" xmlUrl="https://riverside.com/blog/rss.xml" htmlUrl="https://riverside.com/blog" />
+      <outline text="Figma Blog" title="Figma Blog" type="rss" xmlUrl="https://www.figma.com/blog/feed/atom.xml" htmlUrl="https://www.figma.com/blog/" />
+      <outline text="Figma Releases" title="Figma Releases" type="rss" xmlUrl="https://www.figma.com/release-notes/feed/atom.xml" htmlUrl="https://www.figma.com/release-notes/" />
+      <outline text="Replicate" title="Replicate" type="rss" xmlUrl="https://replicate.com/blog/rss" htmlUrl="https://replicate.com/blog" />
+    </outline>
+    <outline text="Writing and publishing" title="Writing and publishing">
+      <outline text="Notion Releases" title="Notion Releases" type="rss" xmlUrl="https://www.notion.com/releases/rss.xml" htmlUrl="https://www.notion.com/releases" />
+      <outline text="Obsidian Blog" title="Obsidian Blog" type="rss" xmlUrl="https://obsidian.md/feed.xml" htmlUrl="https://obsidian.md/" />
+      <outline text="Grammarly" title="Grammarly" type="rss" xmlUrl="https://www.grammarly.com/blog/feed/" htmlUrl="https://www.grammarly.com/blog" />
+      <outline text="DeepL" title="DeepL" type="rss" xmlUrl="https://www.deepl.com/en/blog/rss.xml" htmlUrl="https://www.deepl.com/en/blog" />
+      <outline text="Ghost Changelog" title="Ghost Changelog" type="rss" xmlUrl="https://ghost.org/changelog/rss/" htmlUrl="https://ghost.org/changelog/" />
+      <outline text="Ghost Resources" title="Ghost Resources" type="rss" xmlUrl="https://ghost.org/resources/rss/" htmlUrl="https://ghost.org/resources/" />
+      <outline text="On Substack" title="On Substack" type="rss" xmlUrl="https://on.substack.com/feed" htmlUrl="https://on.substack.com" />
+      <outline text="Buffer" title="Buffer" type="rss" xmlUrl="https://buffer.com/resources/rss/" htmlUrl="https://buffer.com/resources/" />
+      <outline text="Zapier" title="Zapier" type="rss" xmlUrl="https://zapier.com/blog/feeds/latest/" htmlUrl="https://zapier.com/blog" />
+      <outline text="Webflow" title="Webflow" type="rss" xmlUrl="https://webflow.com/blog/rss.xml" htmlUrl="https://webflow.com/blog" />
+      <outline text="WordPress.com" title="WordPress.com" type="rss" xmlUrl="https://wordpress.com/blog/feed/" htmlUrl="https://wordpress.com/blog" />
+      <outline text="Google Search Central" title="Google Search Central" type="rss" xmlUrl="https://developers.google.com/search/blog/feed.xml" htmlUrl="https://developers.google.com/search/blog/" />
+    </outline>
+    <outline text="Developer tools" title="Developer tools">
+      <outline text="Claude Platform" title="Claude Platform" type="rss" xmlUrl="https://platform.claude.com/docs/en/release-notes/feed.xml" htmlUrl="https://platform.claude.com/docs/en/release-notes/overview" />
+      <outline text="OpenAI Developers" title="OpenAI Developers" type="rss" xmlUrl="https://developers.openai.com/rss.xml" htmlUrl="https://developers.openai.com/" />
+      <outline text="Cursor Changelog" title="Cursor Changelog" type="rss" xmlUrl="https://cursor.com/changelog/rss.xml" htmlUrl="https://cursor.com/changelog" />
+      <outline text="GitHub Changelog · All products" title="GitHub Changelog · All products" type="rss" xmlUrl="https://blog.github.com/changelog/feed/" htmlUrl="https://blog.github.com/changelog/" />
+      <outline text="Devin Desktop" title="Devin Desktop" type="rss" xmlUrl="https://docs.devin.ai/desktop/changelog/rss.xml" htmlUrl="https://docs.devin.ai/desktop/changelog" />
+      <outline text="Vercel" title="Vercel" type="rss" xmlUrl="https://vercel.com/atom" htmlUrl="https://vercel.com/" />
+      <outline text="JetBrains AI" title="JetBrains AI" type="rss" xmlUrl="https://blog.jetbrains.com/ai/feed/" htmlUrl="https://blog.jetbrains.com/ai/" />
+      <outline text="JetBrains Junie" title="JetBrains Junie" type="rss" xmlUrl="https://blog.jetbrains.com/junie/feed/" htmlUrl="https://blog.jetbrains.com/junie/" />
+      <outline text="Zed Blog" title="Zed Blog" type="rss" xmlUrl="https://zed.dev/blog.rss" htmlUrl="https://zed.dev/blog" />
+      <outline text="Zed Releases" title="Zed Releases" type="rss" xmlUrl="https://zed.dev/stable-releases.rss" htmlUrl="https://zed.dev/releases/stable" />
+      <outline text="Lovable" title="Lovable" type="rss" xmlUrl="https://lovable.dev/blog/rss.xml" htmlUrl="https://lovable.dev/blog" />
+      <outline text="Google Developers" title="Google Developers" type="rss" xmlUrl="https://developers.googleblog.com/rss/" htmlUrl="https://developers.googleblog.com/en/" />
+      <outline text="Microsoft Agent Framework" title="Microsoft Agent Framework" type="rss" xmlUrl="https://devblogs.microsoft.com/agent-framework/feed/" htmlUrl="https://devblogs.microsoft.com/agent-framework/" />
+      <outline text="LangChain" title="LangChain" type="rss" xmlUrl="https://www.langchain.com/blog/rss.xml" htmlUrl="https://www.langchain.com" />
+      <outline text="LangChain Changelog" title="LangChain Changelog" type="rss" xmlUrl="https://docs.langchain.com/oss/python/releases/changelog/rss.xml" htmlUrl="https://docs.langchain.com" />
+      <outline text="Smol AI" title="Smol AI" type="rss" xmlUrl="https://smol.ai/blog/feed.xml" htmlUrl="https://smol.ai/blog/" />
+    </outline>
+    <outline text="Infrastructure and local AI" title="Infrastructure and local AI">
+      <outline text="Hugging Face" title="Hugging Face" type="rss" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog" />
+      <outline text="Ollama" title="Ollama" type="rss" xmlUrl="https://ollama.com/blog/rss.xml" htmlUrl="https://ollama.com/blog" />
+      <outline text="LM Studio" title="LM Studio" type="rss" xmlUrl="https://lmstudio.ai/rss.xml" htmlUrl="https://lmstudio.ai/blog" />
+      <outline text="OpenRouter" title="OpenRouter" type="rss" xmlUrl="https://openrouter.ai/blog/feed.xml" htmlUrl="https://openrouter.ai/" />
+      <outline text="Together AI" title="Together AI" type="rss" xmlUrl="https://www.together.ai/blog/rss.xml" htmlUrl="https://www.together.ai" />
+      <outline text="NVIDIA Generative AI" title="NVIDIA Generative AI" type="rss" xmlUrl="https://blogs.nvidia.com/blog/category/generative-ai/feed/" htmlUrl="https://blogs.nvidia.com/blog/category/generative-ai/" />
+      <outline text="NVIDIA Technical Blog" title="NVIDIA Technical Blog" type="rss" xmlUrl="https://developer.nvidia.com/blog/feed/" htmlUrl="https://developer.nvidia.com/blog" />
+      <outline text="Cloudflare AI" title="Cloudflare AI" type="rss" xmlUrl="https://blog.cloudflare.com/tag/ai/rss/" htmlUrl="https://blog.cloudflare.com/tag/ai/" />
+      <outline text="Azure AI" title="Azure AI" type="rss" xmlUrl="https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/feed/" htmlUrl="https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/" />
+      <outline text="Microsoft Foundry" title="Microsoft Foundry" type="rss" xmlUrl="https://devblogs.microsoft.com/foundry/feed/" htmlUrl="https://devblogs.microsoft.com/foundry/" />
+      <outline text="Google Cloud AI" title="Google Cloud AI" type="rss" xmlUrl="https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/" htmlUrl="https://cloud.google.com/blog/products/ai-machine-learning/" />
+      <outline text="AWS Machine Learning" title="AWS Machine Learning" type="rss" xmlUrl="https://aws.amazon.com/blogs/machine-learning/feed/" htmlUrl="https://aws.amazon.com/blogs/machine-learning/" />
+      <outline text="AWS AI Announcements" title="AWS AI Announcements" type="rss" xmlUrl="https://aws.amazon.com/blogs/aws/category/artificial-intelligence/feed/" htmlUrl="https://aws.amazon.com/blogs/aws/" />
+      <outline text="Databricks" title="Databricks" type="rss" xmlUrl="https://www.databricks.com/feed" htmlUrl="https://www.databricks.com" />
+      <outline text="PyTorch" title="PyTorch" type="rss" xmlUrl="https://pytorch.org/blog/feed/" htmlUrl="https://pytorch.org/blog/" />
+      <outline text="Weaviate" title="Weaviate" type="rss" xmlUrl="https://weaviate.io/blog/rss.xml" htmlUrl="https://weaviate.io/blog" />
+      <outline text="Elastic" title="Elastic" type="rss" xmlUrl="https://www.elastic.co/blog/feed" htmlUrl="https://www.elastic.co" />
+    </outline>
+    <outline text="Authors and analysis" title="Authors and analysis">
+      <outline text="One Useful Thing" title="One Useful Thing" type="rss" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://www.oneusefulthing.org" />
+      <outline text="Simon Willison" title="Simon Willison" type="rss" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/" />
+      <outline text="Ahead of AI" title="Ahead of AI" type="rss" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com" />
+      <outline text="Interconnects" title="Interconnects" type="rss" xmlUrl="https://www.interconnects.ai/feed" htmlUrl="https://www.interconnects.ai" />
+      <outline text="AI as Normal Technology" title="AI as Normal Technology" type="rss" xmlUrl="https://www.normaltech.ai/feed" htmlUrl="https://www.normaltech.ai" />
+      <outline text="Understanding AI" title="Understanding AI" type="rss" xmlUrl="https://www.understandingai.org/feed" htmlUrl="https://www.understandingai.org" />
+      <outline text="Hamel Husain" title="Hamel Husain" type="rss" xmlUrl="https://hamel.dev/index.xml" htmlUrl="https://hamel.dev/" />
+      <outline text="Eugene Yan" title="Eugene Yan" type="rss" xmlUrl="https://eugeneyan.com/rss/" htmlUrl="https://eugeneyan.com" />
+      <outline text="Drew Breunig" title="Drew Breunig" type="rss" xmlUrl="https://www.dbreunig.com/feed.xml" htmlUrl="https://www.dbreunig.com/" />
+      <outline text="Lilian Weng" title="Lilian Weng" type="rss" xmlUrl="https://lilianweng.github.io/index.xml" htmlUrl="https://lilianweng.github.io/" />
+      <outline text="Andrej Karpathy" title="Andrej Karpathy" type="rss" xmlUrl="https://karpathy.github.io/feed.xml" htmlUrl="https://karpathy.github.io/" />
+      <outline text="Maggie Appleton" title="Maggie Appleton" type="rss" xmlUrl="https://maggieappleton.com/rss.xml" htmlUrl="https://maggieappleton.com" />
+      <outline text="Marcus on AI" title="Marcus on AI" type="rss" xmlUrl="https://garymarcus.substack.com/feed" htmlUrl="https://garymarcus.substack.com" />
+      <outline text="Nate’s Substack" title="Nate’s Substack" type="rss" xmlUrl="https://natesnewsletter.substack.com/feed" htmlUrl="https://natesnewsletter.substack.com" />
+      <outline text="Stratechery" title="Stratechery" type="rss" xmlUrl="https://stratechery.com/feed/" htmlUrl="https://stratechery.com" />
+      <outline text="Benedict Evans" title="Benedict Evans" type="rss" xmlUrl="https://www.ben-evans.com/benedictevans?format=rss" htmlUrl="https://www.ben-evans.com/benedictevans/" />
+      <outline text="Exponential View" title="Exponential View" type="rss" xmlUrl="https://www.exponentialview.co/feed" htmlUrl="https://www.exponentialview.co" />
+      <outline text="Dwarkesh Podcast" title="Dwarkesh Podcast" type="rss" xmlUrl="https://www.dwarkesh.com/feed" htmlUrl="https://www.dwarkesh.com" />
+      <outline text="The Pragmatic Engineer" title="The Pragmatic Engineer" type="rss" xmlUrl="https://newsletter.pragmaticengineer.com/feed" htmlUrl="https://newsletter.pragmaticengineer.com" />
+      <outline text="swyx" title="swyx" type="rss" xmlUrl="https://swyx.io/rss.xml" htmlUrl="https://swyx.io" />
+      <outline text="Lenny’s Newsletter" title="Lenny’s Newsletter" type="rss" xmlUrl="https://www.lennysnewsletter.com/feed" htmlUrl="https://www.lennysnewsletter.com" />
+    </outline>
+    <outline text="Digests and tutorials" title="Digests and tutorials">
+      <outline text="Ben’s Bites" title="Ben’s Bites" type="rss" xmlUrl="https://www.bensbites.com/feed" htmlUrl="https://www.bensbites.com" />
+      <outline text="Import AI" title="Import AI" type="rss" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com" />
+      <outline text="Latent Space" title="Latent Space" type="rss" xmlUrl="https://latent.space/feed" htmlUrl="https://latent.space/" />
+      <outline text="TLDR AI" title="TLDR AI" type="rss" xmlUrl="https://tldr.tech/api/rss/ai" htmlUrl="https://tldr.tech" />
+      <outline text="Towards Data Science" title="Towards Data Science" type="rss" xmlUrl="https://towardsdatascience.com/feed/" htmlUrl="https://towardsdatascience.com/" />
+      <outline text="KDnuggets" title="KDnuggets" type="rss" xmlUrl="https://www.kdnuggets.com/feed" htmlUrl="https://www.kdnuggets.com" />
+      <outline text="Machine Learning Mastery" title="Machine Learning Mastery" type="rss" xmlUrl="https://machinelearningmastery.com/feed/" htmlUrl="https://machinelearningmastery.com/" />
+      <outline text="MarkTechPost" title="MarkTechPost" type="rss" xmlUrl="https://www.marktechpost.com/feed/" htmlUrl="https://www.marktechpost.com/" />
+    </outline>
+    <outline text="Reporting and policy" title="Reporting and policy">
+      <outline text="MIT Technology Review · AI" title="MIT Technology Review · AI" type="rss" xmlUrl="https://www.technologyreview.com/topic/artificial-intelligence/feed/" htmlUrl="https://www.technologyreview.com/topic/artificial-intelligence/" />
+      <outline text="Platformer" title="Platformer" type="rss" xmlUrl="https://www.platformer.news/rss/" htmlUrl="https://www.platformer.news/" />
+      <outline text="The Verge · AI" title="The Verge · AI" type="rss" xmlUrl="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" htmlUrl="https://www.theverge.com/ai-artificial-intelligence" />
+      <outline text="WIRED · AI" title="WIRED · AI" type="rss" xmlUrl="https://www.wired.com/feed/tag/ai/latest/rss" htmlUrl="https://www.wired.com" />
+      <outline text="TechCrunch · AI" title="TechCrunch · AI" type="rss" xmlUrl="https://techcrunch.com/category/artificial-intelligence/feed/" htmlUrl="https://techcrunch.com/category/artificial-intelligence/" />
+      <outline text="Ars Technica · AI" title="Ars Technica · AI" type="rss" xmlUrl="https://arstechnica.com/ai/feed/" htmlUrl="https://arstechnica.com" />
+      <outline text="IEEE Spectrum · AI" title="IEEE Spectrum · AI" type="rss" xmlUrl="https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss" htmlUrl="https://spectrum.ieee.org/" />
+      <outline text="The Decoder" title="The Decoder" type="rss" xmlUrl="https://the-decoder.com/feed/" htmlUrl="https://the-decoder.com/" />
+      <outline text="404 Media" title="404 Media" type="rss" xmlUrl="https://www.404media.co/rss/" htmlUrl="https://www.404media.co/" />
+      <outline text="EFF Deeplinks" title="EFF Deeplinks" type="rss" xmlUrl="https://www.eff.org/rss/updates.xml" htmlUrl="https://www.eff.org/" />
+      <outline text="AlgorithmWatch" title="AlgorithmWatch" type="rss" xmlUrl="https://algorithmwatch.org/en/feed/" htmlUrl="https://algorithmwatch.org" />
+      <outline text="Daring Fireball" title="Daring Fireball" type="rss" xmlUrl="https://daringfireball.net/feeds/main" htmlUrl="https://daringfireball.net/" />
+    </outline>
+    <outline text="Newsrooms and audience" title="Newsrooms and audience">
+      <outline text="JournalismAI" title="JournalismAI" type="rss" xmlUrl="https://www.journalismai.info/blog?format=rss" htmlUrl="https://www.journalismai.info/blog/" />
+      <outline text="Generative AI in the Newsroom" title="Generative AI in the Newsroom" type="rss" xmlUrl="https://generative-ai-newsroom.com/feed" htmlUrl="https://generative-ai-newsroom.com/" />
+      <outline text="Reuters Institute" title="Reuters Institute" type="rss" xmlUrl="https://reutersinstitute.politics.ox.ac.uk/rss.xml" htmlUrl="https://reutersinstitute.politics.ox.ac.uk/" />
+      <outline text="The Journalist’s Resource" title="The Journalist’s Resource" type="rss" xmlUrl="https://journalistsresource.org/feed/" htmlUrl="https://journalistsresource.org/" />
+      <outline text="Full Fact" title="Full Fact" type="rss" xmlUrl="https://fullfact.org/feed/" htmlUrl="https://fullfact.org/" />
+      <outline text="Digiday" title="Digiday" type="rss" xmlUrl="https://digiday.com/feed/" htmlUrl="https://digiday.com/" />
+      <outline text="Press Gazette" title="Press Gazette" type="rss" xmlUrl="https://pressgazette.co.uk/feed/" htmlUrl="https://pressgazette.co.uk/" />
+      <outline text="Columbia Journalism Review" title="Columbia Journalism Review" type="rss" xmlUrl="https://www.cjr.org/feed" htmlUrl="https://www.cjr.org" />
+      <outline text="Podnews" title="Podnews" type="rss" xmlUrl="https://podnews.net/rss" htmlUrl="https://podnews.net" />
+      <outline text="Search Engine Journal · Generative AI" title="Search Engine Journal · Generative AI" type="rss" xmlUrl="https://www.searchenginejournal.com/category/generative-ai/feed/" htmlUrl="https://www.searchenginejournal.com/category/digital/generative-ai/" />
+      <outline text="Ahrefs" title="Ahrefs" type="rss" xmlUrl="https://ahrefs.com/blog/feed/" htmlUrl="https://ahrefs.com/blog/" />
+      <outline text="SparkToro" title="SparkToro" type="rss" xmlUrl="https://sparktoro.com/blog/feed/" htmlUrl="https://sparktoro.com/blog/" />
+      <outline text="Writesonic" title="Writesonic" type="rss" xmlUrl="https://writesonic.com/blog/rss.xml" htmlUrl="https://writesonic.com/blog" />
+    </outline>
+    <outline text="Papers" title="Papers">
+      <outline text="Nature · Machine learning" title="Nature · Machine learning" type="rss" xmlUrl="https://www.nature.com/subjects/machine-learning.rss" htmlUrl="https://www.nature.com/subjects/machine-learning" />
+      <outline text="arXiv · Language" title="arXiv · Language" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.CL" htmlUrl="https://arxiv.org/list/cs.CL/recent" />
+      <outline text="arXiv · AI" title="arXiv · AI" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.AI" htmlUrl="https://arxiv.org/list/cs.AI/recent" />
+      <outline text="arXiv · Machine learning" title="arXiv · Machine learning" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.LG" htmlUrl="https://arxiv.org/list/cs.LG/recent" />
+      <outline text="arXiv · Computer vision" title="arXiv · Computer vision" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.CV" htmlUrl="https://arxiv.org/list/cs.CV/recent" />
+      <outline text="arXiv · Sound" title="arXiv · Sound" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.SD" htmlUrl="https://arxiv.org/list/cs.SD/recent" />
+      <outline text="arXiv · Human-computer interaction" title="arXiv · Human-computer interaction" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.HC" htmlUrl="https://arxiv.org/list/cs.HC/recent" />
+      <outline text="arXiv · Statistical ML" title="arXiv · Statistical ML" type="rss" xmlUrl="https://rss.arxiv.org/rss/stat.ML" htmlUrl="https://arxiv.org/list/stat.ML/recent" />
+    </outline>
+    <outline text="GitHub releases" title="GitHub releases">
+      <outline text="anthropics/claude-code" title="anthropics/claude-code" type="rss" xmlUrl="https://github.com/anthropics/claude-code/releases.atom" htmlUrl="https://github.com/anthropics/claude-code/releases" />
+      <outline text="anthropics/claude-agent-sdk-python" title="anthropics/claude-agent-sdk-python" type="rss" xmlUrl="https://github.com/anthropics/claude-agent-sdk-python/releases.atom" htmlUrl="https://github.com/anthropics/claude-agent-sdk-python/releases" />
+      <outline text="openai/openai-python" title="openai/openai-python" type="rss" xmlUrl="https://github.com/openai/openai-python/releases.atom" htmlUrl="https://github.com/openai/openai-python/releases" />
+      <outline text="openai/openai-agents-python" title="openai/openai-agents-python" type="rss" xmlUrl="https://github.com/openai/openai-agents-python/releases.atom" htmlUrl="https://github.com/openai/openai-agents-python/releases" />
+      <outline text="google-gemini/gemini-cli" title="google-gemini/gemini-cli" type="rss" xmlUrl="https://github.com/google-gemini/gemini-cli/releases.atom" htmlUrl="https://github.com/google-gemini/gemini-cli/releases" />
+      <outline text="googleapis/python-genai" title="googleapis/python-genai" type="rss" xmlUrl="https://github.com/googleapis/python-genai/releases.atom" htmlUrl="https://github.com/googleapis/python-genai/releases" />
+      <outline text="QwenLM/qwen-code" title="QwenLM/qwen-code" type="rss" xmlUrl="https://github.com/QwenLM/qwen-code/releases.atom" htmlUrl="https://github.com/QwenLM/qwen-code/releases" />
+      <outline text="MoonshotAI/kimi-cli" title="MoonshotAI/kimi-cli" type="rss" xmlUrl="https://github.com/MoonshotAI/kimi-cli/releases.atom" htmlUrl="https://github.com/MoonshotAI/kimi-cli/releases" />
+      <outline text="bytedance/deer-flow" title="bytedance/deer-flow" type="rss" xmlUrl="https://github.com/bytedance/deer-flow/releases.atom" htmlUrl="https://github.com/bytedance/deer-flow/releases" />
+      <outline text="mistralai/mistral-vibe" title="mistralai/mistral-vibe" type="rss" xmlUrl="https://github.com/mistralai/mistral-vibe/releases.atom" htmlUrl="https://github.com/mistralai/mistral-vibe/releases" />
+      <outline text="xai-org/xai-sdk-python" title="xai-org/xai-sdk-python" type="rss" xmlUrl="https://github.com/xai-org/xai-sdk-python/releases.atom" htmlUrl="https://github.com/xai-org/xai-sdk-python/releases" />
+      <outline text="perplexityai/perplexity-py" title="perplexityai/perplexity-py" type="rss" xmlUrl="https://github.com/perplexityai/perplexity-py/releases.atom" htmlUrl="https://github.com/perplexityai/perplexity-py/releases" />
+      <outline text="cohere-ai/cohere-python" title="cohere-ai/cohere-python" type="rss" xmlUrl="https://github.com/cohere-ai/cohere-python/releases.atom" htmlUrl="https://github.com/cohere-ai/cohere-python/releases" />
+      <outline text="github/copilot-cli" title="github/copilot-cli" type="rss" xmlUrl="https://github.com/github/copilot-cli/releases.atom" htmlUrl="https://github.com/github/copilot-cli/releases" />
+      <outline text="anomalyco/opencode" title="anomalyco/opencode" type="rss" xmlUrl="https://github.com/anomalyco/opencode/releases.atom" htmlUrl="https://github.com/anomalyco/opencode/releases" />
+      <outline text="OpenHands/OpenHands" title="OpenHands/OpenHands" type="rss" xmlUrl="https://github.com/OpenHands/OpenHands/releases.atom" htmlUrl="https://github.com/OpenHands/OpenHands/releases" />
+      <outline text="cline/cline" title="cline/cline" type="rss" xmlUrl="https://github.com/cline/cline/releases.atom" htmlUrl="https://github.com/cline/cline/releases" />
+      <outline text="ollama/ollama" title="ollama/ollama" type="rss" xmlUrl="https://github.com/ollama/ollama/releases.atom" htmlUrl="https://github.com/ollama/ollama/releases" />
+      <outline text="ggml-org/llama.cpp" title="ggml-org/llama.cpp" type="rss" xmlUrl="https://github.com/ggml-org/llama.cpp/releases.atom" htmlUrl="https://github.com/ggml-org/llama.cpp/releases" />
+      <outline text="ml-explore/mlx-lm" title="ml-explore/mlx-lm" type="rss" xmlUrl="https://github.com/ml-explore/mlx-lm/releases.atom" htmlUrl="https://github.com/ml-explore/mlx-lm/releases" />
+      <outline text="vllm-project/vllm" title="vllm-project/vllm" type="rss" xmlUrl="https://github.com/vllm-project/vllm/releases.atom" htmlUrl="https://github.com/vllm-project/vllm/releases" />
+      <outline text="huggingface/transformers" title="huggingface/transformers" type="rss" xmlUrl="https://github.com/huggingface/transformers/releases.atom" htmlUrl="https://github.com/huggingface/transformers/releases" />
+      <outline text="huggingface/diffusers" title="huggingface/diffusers" type="rss" xmlUrl="https://github.com/huggingface/diffusers/releases.atom" htmlUrl="https://github.com/huggingface/diffusers/releases" />
+      <outline text="open-webui/open-webui" title="open-webui/open-webui" type="rss" xmlUrl="https://github.com/open-webui/open-webui/releases.atom" htmlUrl="https://github.com/open-webui/open-webui/releases" />
+      <outline text="Comfy-Org/ComfyUI" title="Comfy-Org/ComfyUI" type="rss" xmlUrl="https://github.com/Comfy-Org/ComfyUI/releases.atom" htmlUrl="https://github.com/Comfy-Org/ComfyUI/releases" />
+      <outline text="runwayml/sdk-python" title="runwayml/sdk-python" type="rss" xmlUrl="https://github.com/runwayml/sdk-python/releases.atom" htmlUrl="https://github.com/runwayml/sdk-python/releases" />
+      <outline text="elevenlabs/elevenlabs-python" title="elevenlabs/elevenlabs-python" type="rss" xmlUrl="https://github.com/elevenlabs/elevenlabs-python/releases.atom" htmlUrl="https://github.com/elevenlabs/elevenlabs-python/releases" />
+      <outline text="langchain-ai/langchain" title="langchain-ai/langchain" type="rss" xmlUrl="https://github.com/langchain-ai/langchain/releases.atom" htmlUrl="https://github.com/langchain-ai/langchain/releases" />
+      <outline text="langgenius/dify" title="langgenius/dify" type="rss" xmlUrl="https://github.com/langgenius/dify/releases.atom" htmlUrl="https://github.com/langgenius/dify/releases" />
+      <outline text="n8n-io/n8n" title="n8n-io/n8n" type="rss" xmlUrl="https://github.com/n8n-io/n8n/releases.atom" htmlUrl="https://github.com/n8n-io/n8n/releases" />
+      <outline text="obsidianmd/obsidian-releases" title="obsidianmd/obsidian-releases" type="rss" xmlUrl="https://github.com/obsidianmd/obsidian-releases/releases.atom" htmlUrl="https://github.com/obsidianmd/obsidian-releases/releases" />
+      <outline text="openai/codex" title="openai/codex" type="rss" xmlUrl="https://github.com/openai/codex/releases.atom" htmlUrl="https://github.com/openai/codex/releases" />
+      <outline text="ggml-org/whisper.cpp" title="ggml-org/whisper.cpp" type="rss" xmlUrl="https://github.com/ggml-org/whisper.cpp/releases.atom" htmlUrl="https://github.com/ggml-org/whisper.cpp/releases" />
+      <outline text="DeepL/deepl-python" title="DeepL/deepl-python" type="rss" xmlUrl="https://github.com/DeepL/deepl-python/releases.atom" htmlUrl="https://github.com/DeepL/deepl-python/releases" />
+      <outline text="huggingface/smolagents" title="huggingface/smolagents" type="rss" xmlUrl="https://github.com/huggingface/smolagents/releases.atom" htmlUrl="https://github.com/huggingface/smolagents/releases" />
+      <outline text="vercel/ai" title="vercel/ai" type="rss" xmlUrl="https://github.com/vercel/ai/releases.atom" htmlUrl="https://github.com/vercel/ai/releases" />
+      <outline text="zai-org/GLM-OCR" title="zai-org/GLM-OCR" type="rss" xmlUrl="https://github.com/zai-org/GLM-OCR/releases.atom" htmlUrl="https://github.com/zai-org/GLM-OCR/releases" />
+    </outline>
+  </body>
+</opml>

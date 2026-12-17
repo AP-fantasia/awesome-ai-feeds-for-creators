@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · papers</title>
+  </head>
+  <body>
+    <outline text="Papers" title="Papers">
+      <outline text="Nature · Machine learning" title="Nature · Machine learning" type="rss" xmlUrl="https://www.nature.com/subjects/machine-learning.rss" htmlUrl="https://www.nature.com/subjects/machine-learning" />
+      <outline text="arXiv · Language" title="arXiv · Language" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.CL" htmlUrl="https://arxiv.org/list/cs.CL/recent" />
+      <outline text="arXiv · AI" title="arXiv · AI" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.AI" htmlUrl="https://arxiv.org/list/cs.AI/recent" />
+      <outline text="arXiv · Machine learning" title="arXiv · Machine learning" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.LG" htmlUrl="https://arxiv.org/list/cs.LG/recent" />
+      <outline text="arXiv · Computer vision" title="arXiv · Computer vision" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.CV" htmlUrl="https://arxiv.org/list/cs.CV/recent" />
+      <outline text="arXiv · Sound" title="arXiv · Sound" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.SD" htmlUrl="https://arxiv.org/list/cs.SD/recent" />
+      <outline text="arXiv · Human-computer interaction" title="arXiv · Human-computer interaction" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.HC" htmlUrl="https://arxiv.org/list/cs.HC/recent" />
+      <outline text="arXiv · Statistical ML" title="arXiv · Statistical ML" type="rss" xmlUrl="https://rss.arxiv.org/rss/stat.ML" htmlUrl="https://arxiv.org/list/stat.ML/recent" />
+    </outline>
+  </body>
+</opml>

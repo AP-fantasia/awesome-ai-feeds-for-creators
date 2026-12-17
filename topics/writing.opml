@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · writing</title>
+  </head>
+  <body>
+    <outline text="Writing and publishing" title="Writing and publishing">
+      <outline text="Notion Releases" title="Notion Releases" type="rss" xmlUrl="https://www.notion.com/releases/rss.xml" htmlUrl="https://www.notion.com/releases" />
+      <outline text="Obsidian Blog" title="Obsidian Blog" type="rss" xmlUrl="https://obsidian.md/feed.xml" htmlUrl="https://obsidian.md/" />
+      <outline text="Grammarly" title="Grammarly" type="rss" xmlUrl="https://www.grammarly.com/blog/feed/" htmlUrl="https://www.grammarly.com/blog" />
+      <outline text="DeepL" title="DeepL" type="rss" xmlUrl="https://www.deepl.com/en/blog/rss.xml" htmlUrl="https://www.deepl.com/en/blog" />
+      <outline text="Ghost Changelog" title="Ghost Changelog" type="rss" xmlUrl="https://ghost.org/changelog/rss/" htmlUrl="https://ghost.org/changelog/" />
+      <outline text="Ghost Resources" title="Ghost Resources" type="rss" xmlUrl="https://ghost.org/resources/rss/" htmlUrl="https://ghost.org/resources/" />
+      <outline text="On Substack" title="On Substack" type="rss" xmlUrl="https://on.substack.com/feed" htmlUrl="https://on.substack.com" />
+      <outline text="Buffer" title="Buffer" type="rss" xmlUrl="https://buffer.com/resources/rss/" htmlUrl="https://buffer.com/resources/" />
+      <outline text="Zapier" title="Zapier" type="rss" xmlUrl="https://zapier.com/blog/feeds/latest/" htmlUrl="https://zapier.com/blog" />
+      <outline text="Webflow" title="Webflow" type="rss" xmlUrl="https://webflow.com/blog/rss.xml" htmlUrl="https://webflow.com/blog" />
+      <outline text="WordPress.com" title="WordPress.com" type="rss" xmlUrl="https://wordpress.com/blog/feed/" htmlUrl="https://wordpress.com/blog" />
+      <outline text="Google Search Central" title="Google Search Central" type="rss" xmlUrl="https://developers.google.com/search/blog/feed.xml" htmlUrl="https://developers.google.com/search/blog/" />
+    </outline>
+  </body>
+</opml>

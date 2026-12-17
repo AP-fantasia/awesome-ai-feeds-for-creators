@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · starter</title>
+  </head>
+  <body>
+    <outline text="Model and product news" title="Model and product news">
+      <outline text="OpenAI News" title="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news" />
+      <outline text="Claude Changelog" title="Claude Changelog" type="rss" xmlUrl="https://claude.com/changelog/rss.xml" htmlUrl="https://claude.com/changelog" />
+      <outline text="Mistral" title="Mistral" type="rss" xmlUrl="https://mistral.ai/news/rss" htmlUrl="https://mistral.ai/news/" />
+      <outline text="Qwen Research" title="Qwen Research" type="rss" xmlUrl="https://qwen.ai/research/rss" htmlUrl="https://qwen.ai/research" />
+      <outline text="Google AI" title="Google AI" type="rss" xmlUrl="https://blog.google/innovation-and-ai/technology/ai/rss/" htmlUrl="https://blog.google/innovation-and-ai/technology/ai/" />
+    </outline>
+    <outline text="Creative tools" title="Creative tools">
+      <outline text="ElevenLabs" title="ElevenLabs" type="rss" xmlUrl="https://elevenlabs.io/blog/rss.xml" htmlUrl="https://elevenlabs.io/blog" />
+    </outline>
+    <outline text="Writing and publishing" title="Writing and publishing">
+      <outline text="Notion Releases" title="Notion Releases" type="rss" xmlUrl="https://www.notion.com/releases/rss.xml" htmlUrl="https://www.notion.com/releases" />
+    </outline>
+    <outline text="Authors and analysis" title="Authors and analysis">
+      <outline text="One Useful Thing" title="One Useful Thing" type="rss" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://www.oneusefulthing.org" />
+      <outline text="Simon Willison" title="Simon Willison" type="rss" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/" />
+      <outline text="AI as Normal Technology" title="AI as Normal Technology" type="rss" xmlUrl="https://www.normaltech.ai/feed" htmlUrl="https://www.normaltech.ai" />
+    </outline>
+    <outline text="Reporting and policy" title="Reporting and policy">
+      <outline text="Platformer" title="Platformer" type="rss" xmlUrl="https://www.platformer.news/rss/" htmlUrl="https://www.platformer.news/" />
+    </outline>
+    <outline text="Newsrooms and audience" title="Newsrooms and audience">
+      <outline text="JournalismAI" title="JournalismAI" type="rss" xmlUrl="https://www.journalismai.info/blog?format=rss" htmlUrl="https://www.journalismai.info/blog/" />
+    </outline>
+  </body>
+</opml>

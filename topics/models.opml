@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · models</title>
+  </head>
+  <body>
+    <outline text="Model and product news" title="Model and product news">
+      <outline text="OpenAI News" title="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news" />
+      <outline text="Claude Changelog" title="Claude Changelog" type="rss" xmlUrl="https://claude.com/changelog/rss.xml" htmlUrl="https://claude.com/changelog" />
+      <outline text="Claude Articles" title="Claude Articles" type="rss" xmlUrl="https://claude.com/resources/articles/rss.xml" htmlUrl="https://claude.com/resources/articles" />
+      <outline text="Mistral" title="Mistral" type="rss" xmlUrl="https://mistral.ai/news/rss" htmlUrl="https://mistral.ai/news/" />
+      <outline text="Qwen Research" title="Qwen Research" type="rss" xmlUrl="https://qwen.ai/research/rss" htmlUrl="https://qwen.ai/research" />
+      <outline text="Z.ai API · GLM" title="Z.ai API · GLM" type="rss" xmlUrl="https://docs.z.ai/release-notes/new-released/rss.xml" htmlUrl="https://docs.z.ai/release-notes/new-released" />
+      <outline text="Google AI" title="Google AI" type="rss" xmlUrl="https://blog.google/innovation-and-ai/technology/ai/rss/" htmlUrl="https://blog.google/innovation-and-ai/technology/ai/" />
+      <outline text="Google Gemini" title="Google Gemini" type="rss" xmlUrl="https://blog.google/products-and-platforms/products/gemini/rss/" htmlUrl="https://blog.google/products-and-platforms/products/gemini/" />
+      <outline text="Gemini Notebook" title="Gemini Notebook" type="rss" xmlUrl="https://blog.google/innovation-and-ai/products/gemini-notebook/rss/" htmlUrl="https://blog.google/innovation-and-ai/products/gemini-notebook/" />
+      <outline text="Google Labs" title="Google Labs" type="rss" xmlUrl="https://blog.google/innovation-and-ai/models-and-research/google-labs/rss/" htmlUrl="https://blog.google/innovation-and-ai/models-and-research/google-labs/" />
+      <outline text="Google Search" title="Google Search" type="rss" xmlUrl="https://blog.google/products-and-platforms/products/search/rss/" htmlUrl="https://blog.google/products-and-platforms/products/search/" />
+      <outline text="Google Chrome" title="Google Chrome" type="rss" xmlUrl="https://blog.google/products-and-platforms/products/chrome/rss/" htmlUrl="https://blog.google/products-and-platforms/products/chrome/" />
+      <outline text="Google Workspace" title="Google Workspace" type="rss" xmlUrl="https://feeds.feedburner.com/GoogleAppsUpdates" htmlUrl="https://workspaceupdates.googleblog.com/" />
+      <outline text="Microsoft AI" title="Microsoft AI" type="rss" xmlUrl="https://news.microsoft.com/source/topics/ai/feed/" htmlUrl="https://news.microsoft.com/source/topics/ai/" />
+      <outline text="Microsoft Copilot" title="Microsoft Copilot" type="rss" xmlUrl="https://www.microsoft.com/en-us/copilot/blog/feed/" htmlUrl="https://www.microsoft.com/en-us/copilot/blog/" />
+      <outline text="Perplexity API" title="Perplexity API" type="rss" xmlUrl="https://docs.perplexity.ai/docs/resources/changelog/rss.xml" htmlUrl="https://docs.perplexity.ai/docs/resources/changelog" />
+    </outline>
+  </body>
+</opml>

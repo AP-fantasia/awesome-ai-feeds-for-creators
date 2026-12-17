@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · releases</title>
+  </head>
+  <body>
+    <outline text="GitHub releases" title="GitHub releases">
+      <outline text="anthropics/claude-code" title="anthropics/claude-code" type="rss" xmlUrl="https://github.com/anthropics/claude-code/releases.atom" htmlUrl="https://github.com/anthropics/claude-code/releases" />
+      <outline text="anthropics/claude-agent-sdk-python" title="anthropics/claude-agent-sdk-python" type="rss" xmlUrl="https://github.com/anthropics/claude-agent-sdk-python/releases.atom" htmlUrl="https://github.com/anthropics/claude-agent-sdk-python/releases" />
+      <outline text="openai/openai-python" title="openai/openai-python" type="rss" xmlUrl="https://github.com/openai/openai-python/releases.atom" htmlUrl="https://github.com/openai/openai-python/releases" />
+      <outline text="openai/openai-agents-python" title="openai/openai-agents-python" type="rss" xmlUrl="https://github.com/openai/openai-agents-python/releases.atom" htmlUrl="https://github.com/openai/openai-agents-python/releases" />
+      <outline text="google-gemini/gemini-cli" title="google-gemini/gemini-cli" type="rss" xmlUrl="https://github.com/google-gemini/gemini-cli/releases.atom" htmlUrl="https://github.com/google-gemini/gemini-cli/releases" />
+      <outline text="googleapis/python-genai" title="googleapis/python-genai" type="rss" xmlUrl="https://github.com/googleapis/python-genai/releases.atom" htmlUrl="https://github.com/googleapis/python-genai/releases" />
+      <outline text="QwenLM/qwen-code" title="QwenLM/qwen-code" type="rss" xmlUrl="https://github.com/QwenLM/qwen-code/releases.atom" htmlUrl="https://github.com/QwenLM/qwen-code/releases" />
+      <outline text="MoonshotAI/kimi-cli" title="MoonshotAI/kimi-cli" type="rss" xmlUrl="https://github.com/MoonshotAI/kimi-cli/releases.atom" htmlUrl="https://github.com/MoonshotAI/kimi-cli/releases" />
+      <outline text="bytedance/deer-flow" title="bytedance/deer-flow" type="rss" xmlUrl="https://github.com/bytedance/deer-flow/releases.atom" htmlUrl="https://github.com/bytedance/deer-flow/releases" />
+      <outline text="mistralai/mistral-vibe" title="mistralai/mistral-vibe" type="rss" xmlUrl="https://github.com/mistralai/mistral-vibe/releases.atom" htmlUrl="https://github.com/mistralai/mistral-vibe/releases" />
+      <outline text="xai-org/xai-sdk-python" title="xai-org/xai-sdk-python" type="rss" xmlUrl="https://github.com/xai-org/xai-sdk-python/releases.atom" htmlUrl="https://github.com/xai-org/xai-sdk-python/releases" />
+      <outline text="perplexityai/perplexity-py" title="perplexityai/perplexity-py" type="rss" xmlUrl="https://github.com/perplexityai/perplexity-py/releases.atom" htmlUrl="https://github.com/perplexityai/perplexity-py/releases" />
+      <outline text="cohere-ai/cohere-python" title="cohere-ai/cohere-python" type="rss" xmlUrl="https://github.com/cohere-ai/cohere-python/releases.atom" htmlUrl="https://github.com/cohere-ai/cohere-python/releases" />
+      <outline text="github/copilot-cli" title="github/copilot-cli" type="rss" xmlUrl="https://github.com/github/copilot-cli/releases.atom" htmlUrl="https://github.com/github/copilot-cli/releases" />
+      <outline text="anomalyco/opencode" title="anomalyco/opencode" type="rss" xmlUrl="https://github.com/anomalyco/opencode/releases.atom" htmlUrl="https://github.com/anomalyco/opencode/releases" />
+      <outline text="OpenHands/OpenHands" title="OpenHands/OpenHands" type="rss" xmlUrl="https://github.com/OpenHands/OpenHands/releases.atom" htmlUrl="https://github.com/OpenHands/OpenHands/releases" />
+      <outline text="cline/cline" title="cline/cline" type="rss" xmlUrl="https://github.com/cline/cline/releases.atom" htmlUrl="https://github.com/cline/cline/releases" />
+      <outline text="ollama/ollama" title="ollama/ollama" type="rss" xmlUrl="https://github.com/ollama/ollama/releases.atom" htmlUrl="https://github.com/ollama/ollama/releases" />
+      <outline text="ggml-org/llama.cpp" title="ggml-org/llama.cpp" type="rss" xmlUrl="https://github.com/ggml-org/llama.cpp/releases.atom" htmlUrl="https://github.com/ggml-org/llama.cpp/releases" />
+      <outline text="ml-explore/mlx-lm" title="ml-explore/mlx-lm" type="rss" xmlUrl="https://github.com/ml-explore/mlx-lm/releases.atom" htmlUrl="https://github.com/ml-explore/mlx-lm/releases" />
+      <outline text="vllm-project/vllm" title="vllm-project/vllm" type="rss" xmlUrl="https://github.com/vllm-project/vllm/releases.atom" htmlUrl="https://github.com/vllm-project/vllm/releases" />
+      <outline text="huggingface/transformers" title="huggingface/transformers" type="rss" xmlUrl="https://github.com/huggingface/transformers/releases.atom" htmlUrl="https://github.com/huggingface/transformers/releases" />
+      <outline text="huggingface/diffusers" title="huggingface/diffusers" type="rss" xmlUrl="https://github.com/huggingface/diffusers/releases.atom" htmlUrl="https://github.com/huggingface/diffusers/releases" />
+      <outline text="open-webui/open-webui" title="open-webui/open-webui" type="rss" xmlUrl="https://github.com/open-webui/open-webui/releases.atom" htmlUrl="https://github.com/open-webui/open-webui/releases" />
+      <outline text="Comfy-Org/ComfyUI" title="Comfy-Org/ComfyUI" type="rss" xmlUrl="https://github.com/Comfy-Org/ComfyUI/releases.atom" htmlUrl="https://github.com/Comfy-Org/ComfyUI/releases" />
+      <outline text="runwayml/sdk-python" title="runwayml/sdk-python" type="rss" xmlUrl="https://github.com/runwayml/sdk-python/releases.atom" htmlUrl="https://github.com/runwayml/sdk-python/releases" />
+      <outline text="elevenlabs/elevenlabs-python" title="elevenlabs/elevenlabs-python" type="rss" xmlUrl="https://github.com/elevenlabs/elevenlabs-python/releases.atom" htmlUrl="https://github.com/elevenlabs/elevenlabs-python/releases" />
+      <outline text="langchain-ai/langchain" title="langchain-ai/langchain" type="rss" xmlUrl="https://github.com/langchain-ai/langchain/releases.atom" htmlUrl="https://github.com/langchain-ai/langchain/releases" />
+      <outline text="langgenius/dify" title="langgenius/dify" type="rss" xmlUrl="https://github.com/langgenius/dify/releases.atom" htmlUrl="https://github.com/langgenius/dify/releases" />
+      <outline text="n8n-io/n8n" title="n8n-io/n8n" type="rss" xmlUrl="https://github.com/n8n-io/n8n/releases.atom" htmlUrl="https://github.com/n8n-io/n8n/releases" />
+      <outline text="obsidianmd/obsidian-releases" title="obsidianmd/obsidian-releases" type="rss" xmlUrl="https://github.com/obsidianmd/obsidian-releases/releases.atom" htmlUrl="https://github.com/obsidianmd/obsidian-releases/releases" />
+      <outline text="openai/codex" title="openai/codex" type="rss" xmlUrl="https://github.com/openai/codex/releases.atom" htmlUrl="https://github.com/openai/codex/releases" />
+      <outline text="ggml-org/whisper.cpp" title="ggml-org/whisper.cpp" type="rss" xmlUrl="https://github.com/ggml-org/whisper.cpp/releases.atom" htmlUrl="https://github.com/ggml-org/whisper.cpp/releases" />
+      <outline text="DeepL/deepl-python" title="DeepL/deepl-python" type="rss" xmlUrl="https://github.com/DeepL/deepl-python/releases.atom" htmlUrl="https://github.com/DeepL/deepl-python/releases" />
+      <outline text="huggingface/smolagents" title="huggingface/smolagents" type="rss" xmlUrl="https://github.com/huggingface/smolagents/releases.atom" htmlUrl="https://github.com/huggingface/smolagents/releases" />
+      <outline text="vercel/ai" title="vercel/ai" type="rss" xmlUrl="https://github.com/vercel/ai/releases.atom" htmlUrl="https://github.com/vercel/ai/releases" />
+      <outline text="zai-org/GLM-OCR" title="zai-org/GLM-OCR" type="rss" xmlUrl="https://github.com/zai-org/GLM-OCR/releases.atom" htmlUrl="https://github.com/zai-org/GLM-OCR/releases" />
+    </outline>
+  </body>
+</opml>

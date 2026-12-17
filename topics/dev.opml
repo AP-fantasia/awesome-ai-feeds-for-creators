@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · dev</title>
+  </head>
+  <body>
+    <outline text="Developer tools" title="Developer tools">
+      <outline text="Claude Platform" title="Claude Platform" type="rss" xmlUrl="https://platform.claude.com/docs/en/release-notes/feed.xml" htmlUrl="https://platform.claude.com/docs/en/release-notes/overview" />
+      <outline text="OpenAI Developers" title="OpenAI Developers" type="rss" xmlUrl="https://developers.openai.com/rss.xml" htmlUrl="https://developers.openai.com/" />
+      <outline text="Cursor Changelog" title="Cursor Changelog" type="rss" xmlUrl="https://cursor.com/changelog/rss.xml" htmlUrl="https://cursor.com/changelog" />
+      <outline text="GitHub Changelog · All products" title="GitHub Changelog · All products" type="rss" xmlUrl="https://blog.github.com/changelog/feed/" htmlUrl="https://blog.github.com/changelog/" />
+      <outline text="Devin Desktop" title="Devin Desktop" type="rss" xmlUrl="https://docs.devin.ai/desktop/changelog/rss.xml" htmlUrl="https://docs.devin.ai/desktop/changelog" />
+      <outline text="Vercel" title="Vercel" type="rss" xmlUrl="https://vercel.com/atom" htmlUrl="https://vercel.com/" />
+      <outline text="JetBrains AI" title="JetBrains AI" type="rss" xmlUrl="https://blog.jetbrains.com/ai/feed/" htmlUrl="https://blog.jetbrains.com/ai/" />
+      <outline text="JetBrains Junie" title="JetBrains Junie" type="rss" xmlUrl="https://blog.jetbrains.com/junie/feed/" htmlUrl="https://blog.jetbrains.com/junie/" />
+      <outline text="Zed Blog" title="Zed Blog" type="rss" xmlUrl="https://zed.dev/blog.rss" htmlUrl="https://zed.dev/blog" />
+      <outline text="Zed Releases" title="Zed Releases" type="rss" xmlUrl="https://zed.dev/stable-releases.rss" htmlUrl="https://zed.dev/releases/stable" />
+      <outline text="Lovable" title="Lovable" type="rss" xmlUrl="https://lovable.dev/blog/rss.xml" htmlUrl="https://lovable.dev/blog" />
+      <outline text="Google Developers" title="Google Developers" type="rss" xmlUrl="https://developers.googleblog.com/rss/" htmlUrl="https://developers.googleblog.com/en/" />
+      <outline text="Microsoft Agent Framework" title="Microsoft Agent Framework" type="rss" xmlUrl="https://devblogs.microsoft.com/agent-framework/feed/" htmlUrl="https://devblogs.microsoft.com/agent-framework/" />
+      <outline text="LangChain" title="LangChain" type="rss" xmlUrl="https://www.langchain.com/blog/rss.xml" htmlUrl="https://www.langchain.com" />
+      <outline text="LangChain Changelog" title="LangChain Changelog" type="rss" xmlUrl="https://docs.langchain.com/oss/python/releases/changelog/rss.xml" htmlUrl="https://docs.langchain.com" />
+      <outline text="Smol AI" title="Smol AI" type="rss" xmlUrl="https://smol.ai/blog/feed.xml" htmlUrl="https://smol.ai/blog/" />
+    </outline>
+  </body>
+</opml>

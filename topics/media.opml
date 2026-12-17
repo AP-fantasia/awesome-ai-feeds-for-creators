@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · media</title>
+  </head>
+  <body>
+    <outline text="Reporting and policy" title="Reporting and policy">
+      <outline text="MIT Technology Review · AI" title="MIT Technology Review · AI" type="rss" xmlUrl="https://www.technologyreview.com/topic/artificial-intelligence/feed/" htmlUrl="https://www.technologyreview.com/topic/artificial-intelligence/" />
+      <outline text="Platformer" title="Platformer" type="rss" xmlUrl="https://www.platformer.news/rss/" htmlUrl="https://www.platformer.news/" />
+      <outline text="The Verge · AI" title="The Verge · AI" type="rss" xmlUrl="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" htmlUrl="https://www.theverge.com/ai-artificial-intelligence" />
+      <outline text="WIRED · AI" title="WIRED · AI" type="rss" xmlUrl="https://www.wired.com/feed/tag/ai/latest/rss" htmlUrl="https://www.wired.com" />
+      <outline text="TechCrunch · AI" title="TechCrunch · AI" type="rss" xmlUrl="https://techcrunch.com/category/artificial-intelligence/feed/" htmlUrl="https://techcrunch.com/category/artificial-intelligence/" />
+      <outline text="Ars Technica · AI" title="Ars Technica · AI" type="rss" xmlUrl="https://arstechnica.com/ai/feed/" htmlUrl="https://arstechnica.com" />
+      <outline text="IEEE Spectrum · AI" title="IEEE Spectrum · AI" type="rss" xmlUrl="https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss" htmlUrl="https://spectrum.ieee.org/" />
+      <outline text="The Decoder" title="The Decoder" type="rss" xmlUrl="https://the-decoder.com/feed/" htmlUrl="https://the-decoder.com/" />
+      <outline text="404 Media" title="404 Media" type="rss" xmlUrl="https://www.404media.co/rss/" htmlUrl="https://www.404media.co/" />
+      <outline text="EFF Deeplinks" title="EFF Deeplinks" type="rss" xmlUrl="https://www.eff.org/rss/updates.xml" htmlUrl="https://www.eff.org/" />
+      <outline text="AlgorithmWatch" title="AlgorithmWatch" type="rss" xmlUrl="https://algorithmwatch.org/en/feed/" htmlUrl="https://algorithmwatch.org" />
+      <outline text="Daring Fireball" title="Daring Fireball" type="rss" xmlUrl="https://daringfireball.net/feeds/main" htmlUrl="https://daringfireball.net/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · essential</title>
+  </head>
+  <body>
+    <outline text="Model and product news" title="Model and product news">
+      <outline text="OpenAI News" title="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news" />
+      <outline text="Claude Changelog" title="Claude Changelog" type="rss" xmlUrl="https://claude.com/changelog/rss.xml" htmlUrl="https://claude.com/changelog" />
+      <outline text="Claude Articles" title="Claude Articles" type="rss" xmlUrl="https://claude.com/resources/articles/rss.xml" htmlUrl="https://claude.com/resources/articles" />
+      <outline text="Mistral" title="Mistral" type="rss" xmlUrl="https://mistral.ai/news/rss" htmlUrl="https://mistral.ai/news/" />
+      <outline text="Qwen Research" title="Qwen Research" type="rss" xmlUrl="https://qwen.ai/research/rss" htmlUrl="https://qwen.ai/research" />
+      <outline text="Z.ai API · GLM" title="Z.ai API · GLM" type="rss" xmlUrl="https://docs.z.ai/release-notes/new-released/rss.xml" htmlUrl="https://docs.z.ai/release-notes/new-released" />
+      <outline text="Google AI" title="Google AI" type="rss" xmlUrl="https://blog.google/innovation-and-ai/technology/ai/rss/" htmlUrl="https://blog.google/innovation-and-ai/technology/ai/" />
+      <outline text="Gemini Notebook" title="Gemini Notebook" type="rss" xmlUrl="https://blog.google/innovation-and-ai/products/gemini-notebook/rss/" htmlUrl="https://blog.google/innovation-and-ai/products/gemini-notebook/" />
+      <outline text="Google Search" title="Google Search" type="rss" xmlUrl="https://blog.google/products-and-platforms/products/search/rss/" htmlUrl="https://blog.google/products-and-platforms/products/search/" />
+      <outline text="Perplexity API" title="Perplexity API" type="rss" xmlUrl="https://docs.perplexity.ai/docs/resources/changelog/rss.xml" htmlUrl="https://docs.perplexity.ai/docs/resources/changelog" />
+    </outline>
+    <outline text="Research labs" title="Research labs">
+      <outline text="Google DeepMind" title="Google DeepMind" type="rss" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/blog/" />
+      <outline text="Google Research" title="Google Research" type="rss" xmlUrl="https://research.google/blog/rss/" htmlUrl="https://research.google/blog/" />
+      <outline text="Apple Machine Learning Research" title="Apple Machine Learning Research" type="rss" xmlUrl="https://machinelearning.apple.com/rss.xml" htmlUrl="https://machinelearning.apple.com" />
+      <outline text="Allen Institute for AI" title="Allen Institute for AI" type="rss" xmlUrl="https://allenai.org/rss.xml" htmlUrl="https://allenai.org/blog" />
+    </outline>
+    <outline text="Creative tools" title="Creative tools">
+      <outline text="ElevenLabs" title="ElevenLabs" type="rss" xmlUrl="https://elevenlabs.io/blog/rss.xml" htmlUrl="https://elevenlabs.io/blog" />
+      <outline text="Suno" title="Suno" type="rss" xmlUrl="https://suno.com/blog/rss.xml" htmlUrl="https://suno.com/blog" />
+      <outline text="Kapwing" title="Kapwing" type="rss" xmlUrl="https://www.kapwing.com/resources/rss/" htmlUrl="https://www.kapwing.com/resources/" />
+      <outline text="Figma Blog" title="Figma Blog" type="rss" xmlUrl="https://www.figma.com/blog/feed/atom.xml" htmlUrl="https://www.figma.com/blog/" />
+    </outline>
+    <outline text="Writing and publishing" title="Writing and publishing">
+      <outline text="Notion Releases" title="Notion Releases" type="rss" xmlUrl="https://www.notion.com/releases/rss.xml" htmlUrl="https://www.notion.com/releases" />
+      <outline text="On Substack" title="On Substack" type="rss" xmlUrl="https://on.substack.com/feed" htmlUrl="https://on.substack.com" />
+      <outline text="Buffer" title="Buffer" type="rss" xmlUrl="https://buffer.com/resources/rss/" htmlUrl="https://buffer.com/resources/" />
+      <outline text="Google Search Central" title="Google Search Central" type="rss" xmlUrl="https://developers.google.com/search/blog/feed.xml" htmlUrl="https://developers.google.com/search/blog/" />
+    </outline>
+    <outline text="Developer tools" title="Developer tools">
+      <outline text="Cursor Changelog" title="Cursor Changelog" type="rss" xmlUrl="https://cursor.com/changelog/rss.xml" htmlUrl="https://cursor.com/changelog" />
+      <outline text="LangChain" title="LangChain" type="rss" xmlUrl="https://www.langchain.com/blog/rss.xml" htmlUrl="https://www.langchain.com" />
+    </outline>
+    <outline text="Infrastructure and local AI" title="Infrastructure and local AI">
+      <outline text="Hugging Face" title="Hugging Face" type="rss" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog" />
+      <outline text="Ollama" title="Ollama" type="rss" xmlUrl="https://ollama.com/blog/rss.xml" htmlUrl="https://ollama.com/blog" />
+    </outline>
+    <outline text="Authors and analysis" title="Authors and analysis">
+      <outline text="One Useful Thing" title="One Useful Thing" type="rss" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://www.oneusefulthing.org" />
+      <outline text="Simon Willison" title="Simon Willison" type="rss" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/" />
+      <outline text="Ahead of AI" title="Ahead of AI" type="rss" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com" />
+      <outline text="Interconnects" title="Interconnects" type="rss" xmlUrl="https://www.interconnects.ai/feed" htmlUrl="https://www.interconnects.ai" />
+      <outline text="AI as Normal Technology" title="AI as Normal Technology" type="rss" xmlUrl="https://www.normaltech.ai/feed" htmlUrl="https://www.normaltech.ai" />
+      <outline text="Understanding AI" title="Understanding AI" type="rss" xmlUrl="https://www.understandingai.org/feed" htmlUrl="https://www.understandingai.org" />
+      <outline text="Drew Breunig" title="Drew Breunig" type="rss" xmlUrl="https://www.dbreunig.com/feed.xml" htmlUrl="https://www.dbreunig.com/" />
+    </outline>
+    <outline text="Digests and tutorials" title="Digests and tutorials">
+      <outline text="Ben’s Bites" title="Ben’s Bites" type="rss" xmlUrl="https://www.bensbites.com/feed" htmlUrl="https://www.bensbites.com" />
+      <outline text="Import AI" title="Import AI" type="rss" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com" />
+      <outline text="Latent Space" title="Latent Space" type="rss" xmlUrl="https://latent.space/feed" htmlUrl="https://latent.space/" />
+    </outline>
+    <outline text="Reporting and policy" title="Reporting and policy">
+      <outline text="MIT Technology Review · AI" title="MIT Technology Review · AI" type="rss" xmlUrl="https://www.technologyreview.com/topic/artificial-intelligence/feed/" htmlUrl="https://www.technologyreview.com/topic/artificial-intelligence/" />
+      <outline text="Platformer" title="Platformer" type="rss" xmlUrl="https://www.platformer.news/rss/" htmlUrl="https://www.platformer.news/" />
+      <outline text="TechCrunch · AI" title="TechCrunch · AI" type="rss" xmlUrl="https://techcrunch.com/category/artificial-intelligence/feed/" htmlUrl="https://techcrunch.com/category/artificial-intelligence/" />
+      <outline text="The Decoder" title="The Decoder" type="rss" xmlUrl="https://the-decoder.com/feed/" htmlUrl="https://the-decoder.com/" />
+    </outline>
+    <outline text="Newsrooms and audience" title="Newsrooms and audience">
+      <outline text="JournalismAI" title="JournalismAI" type="rss" xmlUrl="https://www.journalismai.info/blog?format=rss" htmlUrl="https://www.journalismai.info/blog/" />
+      <outline text="Generative AI in the Newsroom" title="Generative AI in the Newsroom" type="rss" xmlUrl="https://generative-ai-newsroom.com/feed" htmlUrl="https://generative-ai-newsroom.com/" />
+      <outline text="Reuters Institute" title="Reuters Institute" type="rss" xmlUrl="https://reutersinstitute.politics.ox.ac.uk/rss.xml" htmlUrl="https://reutersinstitute.politics.ox.ac.uk/" />
+      <outline text="Full Fact" title="Full Fact" type="rss" xmlUrl="https://fullfact.org/feed/" htmlUrl="https://fullfact.org/" />
+    </outline>
+  </body>
+</opml>

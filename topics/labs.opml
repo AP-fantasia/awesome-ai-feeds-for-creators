@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · labs</title>
+  </head>
+  <body>
+    <outline text="Research labs" title="Research labs">
+      <outline text="Google DeepMind" title="Google DeepMind" type="rss" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/blog/" />
+      <outline text="Google Research" title="Google Research" type="rss" xmlUrl="https://research.google/blog/rss/" htmlUrl="https://research.google/blog/" />
+      <outline text="Apple Machine Learning Research" title="Apple Machine Learning Research" type="rss" xmlUrl="https://machinelearning.apple.com/rss.xml" htmlUrl="https://machinelearning.apple.com" />
+      <outline text="Microsoft Research" title="Microsoft Research" type="rss" xmlUrl="https://www.microsoft.com/en-us/research/feed/" htmlUrl="https://www.microsoft.com/en-us/research/" />
+      <outline text="Microsoft AI for Good Lab" title="Microsoft AI for Good Lab" type="rss" xmlUrl="https://www.microsoft.com/en-us/research/group/ai-frontiers/feed/" htmlUrl="https://www.microsoft.com/en-us/research/" />
+      <outline text="Meta Engineering · ML Applications" title="Meta Engineering · ML Applications" type="rss" xmlUrl="https://engineering.fb.com/category/ml-applications/feed/" htmlUrl="https://engineering.fb.com/category/ml-applications/" />
+      <outline text="Allen Institute for AI" title="Allen Institute for AI" type="rss" xmlUrl="https://allenai.org/rss.xml" htmlUrl="https://allenai.org/blog" />
+      <outline text="Berkeley AI Research" title="Berkeley AI Research" type="rss" xmlUrl="https://bair.berkeley.edu/blog/feed.xml" htmlUrl="https://bair.berkeley.edu/blog/" />
+      <outline text="MIT News · AI" title="MIT News · AI" type="rss" xmlUrl="https://news.mit.edu/rss/topic/artificial-intelligence2" htmlUrl="https://news.mit.edu/topic/artificial-intelligence2" />
+      <outline text="NeurIPS" title="NeurIPS" type="rss" xmlUrl="https://blog.neurips.cc/feed/" htmlUrl="https://blog.neurips.cc" />
+    </outline>
+  </body>
+</opml>

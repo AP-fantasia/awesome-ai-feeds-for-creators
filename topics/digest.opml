@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · digest</title>
+  </head>
+  <body>
+    <outline text="Digests and tutorials" title="Digests and tutorials">
+      <outline text="Ben’s Bites" title="Ben’s Bites" type="rss" xmlUrl="https://www.bensbites.com/feed" htmlUrl="https://www.bensbites.com" />
+      <outline text="Import AI" title="Import AI" type="rss" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com" />
+      <outline text="Latent Space" title="Latent Space" type="rss" xmlUrl="https://latent.space/feed" htmlUrl="https://latent.space/" />
+      <outline text="TLDR AI" title="TLDR AI" type="rss" xmlUrl="https://tldr.tech/api/rss/ai" htmlUrl="https://tldr.tech" />
+      <outline text="Towards Data Science" title="Towards Data Science" type="rss" xmlUrl="https://towardsdatascience.com/feed/" htmlUrl="https://towardsdatascience.com/" />
+      <outline text="KDnuggets" title="KDnuggets" type="rss" xmlUrl="https://www.kdnuggets.com/feed" htmlUrl="https://www.kdnuggets.com" />
+      <outline text="Machine Learning Mastery" title="Machine Learning Mastery" type="rss" xmlUrl="https://machinelearningmastery.com/feed/" htmlUrl="https://machinelearningmastery.com/" />
+      <outline text="MarkTechPost" title="MarkTechPost" type="rss" xmlUrl="https://www.marktechpost.com/feed/" htmlUrl="https://www.marktechpost.com/" />
+    </outline>
+  </body>
+</opml>

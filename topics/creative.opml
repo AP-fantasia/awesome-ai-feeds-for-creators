@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · creative</title>
+  </head>
+  <body>
+    <outline text="Creative tools" title="Creative tools">
+      <outline text="ElevenLabs" title="ElevenLabs" type="rss" xmlUrl="https://elevenlabs.io/blog/rss.xml" htmlUrl="https://elevenlabs.io/blog" />
+      <outline text="Suno" title="Suno" type="rss" xmlUrl="https://suno.com/blog/rss.xml" htmlUrl="https://suno.com/blog" />
+      <outline text="Stability AI" title="Stability AI" type="rss" xmlUrl="https://stability.ai/news-updates?format=rss" htmlUrl="https://stability.ai/news-updates/" />
+      <outline text="Kapwing" title="Kapwing" type="rss" xmlUrl="https://www.kapwing.com/resources/rss/" htmlUrl="https://www.kapwing.com/resources/" />
+      <outline text="Riverside" title="Riverside" type="rss" xmlUrl="https://riverside.com/blog/rss.xml" htmlUrl="https://riverside.com/blog" />
+      <outline text="Figma Blog" title="Figma Blog" type="rss" xmlUrl="https://www.figma.com/blog/feed/atom.xml" htmlUrl="https://www.figma.com/blog/" />
+      <outline text="Figma Releases" title="Figma Releases" type="rss" xmlUrl="https://www.figma.com/release-notes/feed/atom.xml" htmlUrl="https://www.figma.com/release-notes/" />
+      <outline text="Replicate" title="Replicate" type="rss" xmlUrl="https://replicate.com/blog/rss" htmlUrl="https://replicate.com/blog" />
+    </outline>
+  </body>
+</opml>

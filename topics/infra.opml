@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · infra</title>
+  </head>
+  <body>
+    <outline text="Infrastructure and local AI" title="Infrastructure and local AI">
+      <outline text="Hugging Face" title="Hugging Face" type="rss" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog" />
+      <outline text="Ollama" title="Ollama" type="rss" xmlUrl="https://ollama.com/blog/rss.xml" htmlUrl="https://ollama.com/blog" />
+      <outline text="LM Studio" title="LM Studio" type="rss" xmlUrl="https://lmstudio.ai/rss.xml" htmlUrl="https://lmstudio.ai/blog" />
+      <outline text="OpenRouter" title="OpenRouter" type="rss" xmlUrl="https://openrouter.ai/blog/feed.xml" htmlUrl="https://openrouter.ai/" />
+      <outline text="Together AI" title="Together AI" type="rss" xmlUrl="https://www.together.ai/blog/rss.xml" htmlUrl="https://www.together.ai" />
+      <outline text="NVIDIA Generative AI" title="NVIDIA Generative AI" type="rss" xmlUrl="https://blogs.nvidia.com/blog/category/generative-ai/feed/" htmlUrl="https://blogs.nvidia.com/blog/category/generative-ai/" />
+      <outline text="NVIDIA Technical Blog" title="NVIDIA Technical Blog" type="rss" xmlUrl="https://developer.nvidia.com/blog/feed/" htmlUrl="https://developer.nvidia.com/blog" />
+      <outline text="Cloudflare AI" title="Cloudflare AI" type="rss" xmlUrl="https://blog.cloudflare.com/tag/ai/rss/" htmlUrl="https://blog.cloudflare.com/tag/ai/" />
+      <outline text="Azure AI" title="Azure AI" type="rss" xmlUrl="https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/feed/" htmlUrl="https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/" />
+      <outline text="Microsoft Foundry" title="Microsoft Foundry" type="rss" xmlUrl="https://devblogs.microsoft.com/foundry/feed/" htmlUrl="https://devblogs.microsoft.com/foundry/" />
+      <outline text="Google Cloud AI" title="Google Cloud AI" type="rss" xmlUrl="https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/" htmlUrl="https://cloud.google.com/blog/products/ai-machine-learning/" />
+      <outline text="AWS Machine Learning" title="AWS Machine Learning" type="rss" xmlUrl="https://aws.amazon.com/blogs/machine-learning/feed/" htmlUrl="https://aws.amazon.com/blogs/machine-learning/" />
+      <outline text="AWS AI Announcements" title="AWS AI Announcements" type="rss" xmlUrl="https://aws.amazon.com/blogs/aws/category/artificial-intelligence/feed/" htmlUrl="https://aws.amazon.com/blogs/aws/" />
+      <outline text="Databricks" title="Databricks" type="rss" xmlUrl="https://www.databricks.com/feed" htmlUrl="https://www.databricks.com" />
+      <outline text="PyTorch" title="PyTorch" type="rss" xmlUrl="https://pytorch.org/blog/feed/" htmlUrl="https://pytorch.org/blog/" />
+      <outline text="Weaviate" title="Weaviate" type="rss" xmlUrl="https://weaviate.io/blog/rss.xml" htmlUrl="https://weaviate.io/blog" />
+      <outline text="Elastic" title="Elastic" type="rss" xmlUrl="https://www.elastic.co/blog/feed" htmlUrl="https://www.elastic.co" />
+    </outline>
+  </body>
+</opml>

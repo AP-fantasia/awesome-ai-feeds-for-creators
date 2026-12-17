@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>AI for creators · authors</title>
+  </head>
+  <body>
+    <outline text="Authors and analysis" title="Authors and analysis">
+      <outline text="One Useful Thing" title="One Useful Thing" type="rss" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://www.oneusefulthing.org" />
+      <outline text="Simon Willison" title="Simon Willison" type="rss" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/" />
+      <outline text="Ahead of AI" title="Ahead of AI" type="rss" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com" />
+      <outline text="Interconnects" title="Interconnects" type="rss" xmlUrl="https://www.interconnects.ai/feed" htmlUrl="https://www.interconnects.ai" />
+      <outline text="AI as Normal Technology" title="AI as Normal Technology" type="rss" xmlUrl="https://www.normaltech.ai/feed" htmlUrl="https://www.normaltech.ai" />
+      <outline text="Understanding AI" title="Understanding AI" type="rss" xmlUrl="https://www.understandingai.org/feed" htmlUrl="https://www.understandingai.org" />
+      <outline text="Hamel Husain" title="Hamel Husain" type="rss" xmlUrl="https://hamel.dev/index.xml" htmlUrl="https://hamel.dev/" />
+      <outline text="Eugene Yan" title="Eugene Yan" type="rss" xmlUrl="https://eugeneyan.com/rss/" htmlUrl="https://eugeneyan.com" />
+      <outline text="Drew Breunig" title="Drew Breunig" type="rss" xmlUrl="https://www.dbreunig.com/feed.xml" htmlUrl="https://www.dbreunig.com/" />
+      <outline text="Lilian Weng" title="Lilian Weng" type="rss" xmlUrl="https://lilianweng.github.io/index.xml" htmlUrl="https://lilianweng.github.io/" />
+      <outline text="Andrej Karpathy" title="Andrej Karpathy" type="rss" xmlUrl="https://karpathy.github.io/feed.xml" htmlUrl="https://karpathy.github.io/" />
+      <outline text="Maggie Appleton" title="Maggie Appleton" type="rss" xmlUrl="https://maggieappleton.com/rss.xml" htmlUrl="https://maggieappleton.com" />
+      <outline text="Marcus on AI" title="Marcus on AI" type="rss" xmlUrl="https://garymarcus.substack.com/feed" htmlUrl="https://garymarcus.substack.com" />
+      <outline text="Nate’s Substack" title="Nate’s Substack" type="rss" xmlUrl="https://natesnewsletter.substack.com/feed" htmlUrl="https://natesnewsletter.substack.com" />
+      <outline text="Stratechery" title="Stratechery" type="rss" xmlUrl="https://stratechery.com/feed/" htmlUrl="https://stratechery.com" />
+      <outline text="Benedict Evans" title="Benedict Evans" type="rss" xmlUrl="https://www.ben-evans.com/benedictevans?format=rss" htmlUrl="https://www.ben-evans.com/benedictevans/" />
+      <outline text="Exponential View" title="Exponential View" type="rss" xmlUrl="https://www.exponentialview.co/feed" htmlUrl="https://www.exponentialview.co" />
+      <outline text="Dwarkesh Podcast" title="Dwarkesh Podcast" type="rss" xmlUrl="https://www.dwarkesh.com/feed" htmlUrl="https://www.dwarkesh.com" />
+      <outline text="The Pragmatic Engineer" title="The Pragmatic Engineer" type="rss" xmlUrl="https://newsletter.pragmaticengineer.com/feed" htmlUrl="https://newsletter.pragmaticengineer.com" />
+      <outline text="swyx" title="swyx" type="rss" xmlUrl="https://swyx.io/rss.xml" htmlUrl="https://swyx.io" />
+      <outline text="Lenny’s Newsletter" title="Lenny’s Newsletter" type="rss" xmlUrl="https://www.lennysnewsletter.com/feed" htmlUrl="https://www.lennysnewsletter.com" />
+    </outline>
+  </body>
+</opml>
