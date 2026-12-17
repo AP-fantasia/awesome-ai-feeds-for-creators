@@ -1,38 +1,67 @@
-# AI Feeds for Independent Creators
+# Awesome AI Feeds for Creators
 
-A working source list for newsletter writers, reporters and video creators. Follow a product launch, see what people actually tried and check what the original evidence supports.
+**178 RSS and Atom feeds · 12 topics · [CC BY 4.0](#license)**
 
-## Pick one OPML file
+Writing an AI newsletter or scripting your next video? Start with 12 feeds that pair product announcements with independent reporting and hands-on experiments.
 
-- [Starter · 12](starter.opml) for a first issue. Read the announcements alongside newsroom experiments and independent commentary.
-- [Essential · 44](essential.opml) adds research, creative tools and reporting for a weekly publication.
-- [Official · 79](official.opml) collects product teams, company blogs, labs and research institutions.
-- [Complete · 178](complete.opml) includes every folder below. Papers and software releases can generate a large number of updates.
+**[Get the 12-feed starter file](https://raw.githubusercontent.com/AP-fantasia/awesome-ai-feeds-for-creators/main/starter.opml)**　·　[Browse by topic](#browse-by-topic)　·　[Import help](#how-to-import)
 
-Open a file and select **Download raw file**. Choose OPML import in your reader. The sets overlap. Pick one or download individual folders. Some publishers restrict full articles and some cover topics beyond AI.
+Curated by Peter AO. I built [Eviditor for Mac](https://www.eviditor.cloud/en/?utm_source=github&utm_medium=referral&utm_campaign=ai_feeds&utm_content=intro) to help me choose a story from my reading and draft a newsletter, LinkedIn carousel and video script from the same research.
 
-## Try a reporting question
+## Choose a collection
 
-Could two writers in the same city get different access to the same AI feature? Compare [OpenAI’s Skydive documentation](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) with [a writer’s experience](https://www.platformer.news/openais-skydive-feels-like-the-future/). Look at the plan, the workspace and the date. The exception may be the most useful part of the story.
+| OPML file | Feeds | Choose this if you want to… |
+| --- | ---: | --- |
+| [Starter](starter.opml) | 12 | Plan a first issue without a crowded inbox. |
+| [Essential](essential.opml) | 44 | Follow research, reporting and creative tools every week. |
+| [Official](official.opml) | 79 | Read announcements directly from companies, labs and product teams. |
+| [Complete](complete.opml) | 178 | Explore every topic, including papers and software releases. |
 
-Checked December 17, 2026. Each subscription returned XML with entries. Counts refer to channels. Several organizations publish multiple channels. Dates refer to entries observed in that snapshot. A product feed can lag its website. GitHub feeds cover individual projects and may include prereleases. Cross-posts can occur across feeds.
+## How to import
 
-| Folder | Feeds |
-|---|---:|
-| [Model and product news](topics/models.opml) | 16 |
-| [Research labs](topics/labs.opml) | 10 |
-| [Creative tools](topics/creative.opml) | 8 |
-| [Writing and publishing](topics/writing.opml) | 12 |
-| [Developer tools](topics/dev.opml) | 16 |
-| [Infrastructure and local AI](topics/infra.opml) | 17 |
-| [Authors and analysis](topics/authors.opml) | 21 |
-| [Digests and tutorials](topics/digest.opml) | 8 |
-| [Reporting and policy](topics/media.opml) | 12 |
-| [Newsrooms and audience](topics/press.opml) | 13 |
-| [Papers](topics/papers.opml) | 8 |
-| [GitHub releases](topics/releases.opml) | 37 |
+1. Pick **one** collection or topic. The files overlap.
+2. Open its file on GitHub and select **Download raw file**. If your browser displays XML, save it with the `.opml` extension.
+3. In your feed reader, choose **Import OPML** and select the saved file. For a single source, expand a topic below and copy its RSS or Atom link.
 
-### Model and product news
+## From a feed to a story
+
+**Could two writers in the same city get different access to the same AI feature?**
+
+Start with [OpenAI’s Skydive documentation](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac). Compare the eligibility rules with [one writer’s experience](https://www.platformer.news/openais-skydive-feels-like-the-future/). Check the plan, workspace and date before you write.
+
+| Format | Angle |
+| --- | --- |
+| Newsletter | Explain why the two writers might see different options on their Macs. |
+| LinkedIn carousel | Walk readers through their plan, region and workspace. |
+| Short video | Open with “Why can’t I see Skydive?” and show where to look first. |
+
+[See how Eviditor turns one report into an article, carousel and script →](https://www.eviditor.cloud/en/?utm_source=github&utm_medium=referral&utm_campaign=ai_feeds&utm_content=example#formats) The example uses a Berkeley Lab report on data centers.
+
+## Browse by topic
+
+Choose an OPML file below or [inspect individual feeds](#source-directory).
+
+| Topic | Feeds | Examples |
+| --- | ---: | --- |
+| [Model and product news](topics/models.opml) | 16 | OpenAI, Claude, Mistral, Qwen, Gemini |
+| [Research labs](topics/labs.opml) | 10 | DeepMind, Apple, Berkeley, MIT |
+| [Creative tools](topics/creative.opml) | 8 | ElevenLabs, Suno, Figma, Stability AI |
+| [Writing and publishing](topics/writing.opml) | 12 | Notion, Substack, Ghost, Buffer |
+| [Developer tools](topics/dev.opml) | 16 | Cursor, JetBrains, Claude Platform |
+| [Infrastructure and local AI](topics/infra.opml) | 17 | Hugging Face, Ollama, LM Studio |
+| [Authors and analysis](topics/authors.opml) | 21 | Simon Willison, Ethan Mollick, Lilian Weng |
+| [Digests and tutorials](topics/digest.opml) | 8 | Import AI, Latent Space, TLDR AI |
+| [Reporting and policy](topics/media.opml) | 12 | Platformer, The Verge, MIT Technology Review |
+| [Newsrooms and audience](topics/press.opml) | 13 | JournalismAI, Full Fact, Reuters Institute |
+| [Papers](topics/papers.opml) | 8 | arXiv, Nature · high volume |
+| [GitHub releases](topics/releases.opml) | 37 | Codex, Claude Code, ComfyUI · includes prereleases |
+
+## Source directory
+
+Expand a topic to see publishers, subscription links and entry dates. **Checked December 17, 2026.** Each feed returned entries at that check. Dates are a snapshot. Some publishers restrict full articles, and stories can appear in multiple feeds. Counts refer to channels, so one organization may appear several times.
+
+<details>
+<summary><strong>Model and product news</strong> · 16 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -53,7 +82,12 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [Microsoft Copilot](https://www.microsoft.com/en-us/copilot/blog/) | [RSS](https://www.microsoft.com/en-us/copilot/blog/feed/) | 2026-09-25 |
 | [Perplexity API](https://docs.perplexity.ai/docs/resources/changelog) | [RSS](https://docs.perplexity.ai/docs/resources/changelog/rss.xml) | 2026-12-16 |
 
-### Research labs
+[Get this topic](topics/models.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
+<details>
+<summary><strong>Research labs</strong> · 10 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -68,7 +102,12 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [MIT News · AI](https://news.mit.edu/topic/artificial-intelligence2) | [RSS](https://news.mit.edu/rss/topic/artificial-intelligence2) | 2026-12-14 |
 | [NeurIPS](https://blog.neurips.cc) | [RSS](https://blog.neurips.cc/feed/) | 2026-12-15 |
 
-### Creative tools
+[Get this topic](topics/labs.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
+<details>
+<summary><strong>Creative tools</strong> · 8 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -81,7 +120,12 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [Figma Releases](https://www.figma.com/release-notes/) | [Atom](https://www.figma.com/release-notes/feed/atom.xml) | 2026-12-16 |
 | [Replicate](https://replicate.com/blog) | [RSS](https://replicate.com/blog/rss) | 2026-11-03 |
 
-### Writing and publishing
+[Get this topic](topics/creative.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
+<details>
+<summary><strong>Writing and publishing</strong> · 12 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -98,7 +142,12 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [WordPress.com](https://wordpress.com/blog) | [RSS](https://wordpress.com/blog/feed/) | 2026-12-16 |
 | [Google Search Central](https://developers.google.com/search/blog/) | [RSS](https://developers.google.com/search/blog/feed.xml) | 2026-12-09 |
 
-### Developer tools
+[Get this topic](topics/writing.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
+<details>
+<summary><strong>Developer tools</strong> · 16 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -119,7 +168,12 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [LangChain Changelog](https://docs.langchain.com) | [RSS](https://docs.langchain.com/oss/python/releases/changelog/rss.xml) | 2026-12-15 |
 | [Smol AI](https://smol.ai/blog/) | [RSS](https://smol.ai/blog/feed.xml) | 2026-12-16 |
 
-### Infrastructure and local AI
+[Get this topic](topics/dev.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
+<details>
+<summary><strong>Infrastructure and local AI</strong> · 17 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -141,7 +195,12 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [Weaviate](https://weaviate.io/blog) | [RSS](https://weaviate.io/blog/rss.xml) | 2026-12-15 |
 | [Elastic](https://www.elastic.co) | [RSS](https://www.elastic.co/blog/feed) | 2026-12-15 |
 
-### Authors and analysis
+[Get this topic](topics/infra.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
+<details>
+<summary><strong>Authors and analysis</strong> · 21 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -167,7 +226,12 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [swyx](https://swyx.io) | [RSS](https://swyx.io/rss.xml) | 2026-12-06 |
 | [Lenny’s Newsletter](https://www.lennysnewsletter.com) | [RSS](https://www.lennysnewsletter.com/feed) | 2026-12-15 |
 
-### Digests and tutorials
+[Get this topic](topics/authors.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
+<details>
+<summary><strong>Digests and tutorials</strong> · 8 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -180,7 +244,12 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [Machine Learning Mastery](https://machinelearningmastery.com/) | [RSS](https://machinelearningmastery.com/feed/) | 2026-12-16 · sample article returned 403 |
 | [MarkTechPost](https://www.marktechpost.com/) | [RSS](https://www.marktechpost.com/feed/) | 2026-12-17 · sample article returned 403 |
 
-### Reporting and policy
+[Get this topic](topics/digest.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
+<details>
+<summary><strong>Reporting and policy</strong> · 12 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -197,7 +266,12 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [AlgorithmWatch](https://algorithmwatch.org) | [RSS](https://algorithmwatch.org/en/feed/) | 2026-12-11 |
 | [Daring Fireball](https://daringfireball.net/) | [Atom](https://daringfireball.net/feeds/main) | 2026-12-16 |
 
-### Newsrooms and audience
+[Get this topic](topics/media.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
+<details>
+<summary><strong>Newsrooms and audience</strong> · 13 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -215,7 +289,12 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [SparkToro](https://sparktoro.com/blog/) | [RSS](https://sparktoro.com/blog/feed/) | 2026-12-16 |
 | [Writesonic](https://writesonic.com/blog) | [RSS](https://writesonic.com/blog/rss.xml) | 2026-12-16 |
 
-### Papers
+[Get this topic](topics/press.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
+<details>
+<summary><strong>Papers</strong> · 8 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -228,7 +307,12 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [arXiv · Human-computer interaction](https://arxiv.org/list/cs.HC/recent) | [RSS](https://rss.arxiv.org/rss/cs.HC) | 2026-12-16 |
 | [arXiv · Statistical ML](https://arxiv.org/list/stat.ML/recent) | [RSS](https://rss.arxiv.org/rss/stat.ML) | 2026-12-16 |
 
-### GitHub releases
+[Get this topic](topics/papers.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
+<details>
+<summary><strong>GitHub releases</strong> · 37 feeds</summary>
 
 | Source | Subscribe | Latest entry |
 |---|---|---|
@@ -270,8 +354,33 @@ Checked December 17, 2026. Each subscription returned XML with entries. Counts r
 | [vercel/ai](https://github.com/vercel/ai/releases) | [Atom](https://github.com/vercel/ai/releases.atom) | 2026-12-16 |
 | [zai-org/GLM-OCR](https://github.com/zai-org/GLM-OCR/releases) | [Atom](https://github.com/zai-org/GLM-OCR/releases.atom) | 2026-04-08 |
 
+[Get this topic](topics/releases.opml) · [Back to collections](#choose-a-collection)
+
+</details>
+
 ## Suggest a source
 
-Send the publisher’s page, a public RSS or Atom URL and one example of the coverage it adds. Flag paywalls, duplicated channels and broken links. Publishers retain rights to their work.
+[Suggest a feed or report a broken link](https://github.com/AP-fantasia/awesome-ai-feeds-for-creators/issues/new). Include the publisher’s page, the RSS or Atom URL and an example story. Please flag paid access and overlapping coverage.
 
-Curated by Peter AO, developer of [Eviditor for Mac](https://www.eviditor.cloud/). I put this together for my own AI newsletter.
+## License
+
+Peter AO licenses the original writing and the selection and arrangement of this collection, to the extent he holds rights in them, under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) ([license text](LICENSE)). You can share and adapt that material, including commercially, with attribution, a link to the license and a note of any changes.
+
+The license excludes third-party articles, feed content, images and trademarks.
+
+**Example credit for an adapted list**
+
+> Adapted from [Awesome AI Feeds for Creators](https://github.com/AP-fantasia/awesome-ai-feeds-for-creators) by Peter AO, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I selected the writing feeds and regrouped them by topic.
+
+<details>
+<summary>Copy the Markdown credit</summary>
+
+```markdown
+Adapted from [Awesome AI Feeds for Creators](https://github.com/AP-fantasia/awesome-ai-feeds-for-creators) by Peter AO, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I selected the writing feeds and regrouped them by topic.
+```
+
+Replace the final sentence with the changes you made.
+
+</details>
+
+[Back to the top](#awesome-ai-feeds-for-creators)
